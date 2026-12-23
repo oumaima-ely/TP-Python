@@ -4,3 +4,4 @@ if L!=l :
  print ("c'est un rectangle")
 else :
  print ("c'est un carré")
+# TP2
