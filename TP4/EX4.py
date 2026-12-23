@@ -1,4 +1,4 @@
-# Exercice 4 : Recherche de sous-chaîne (sans l'opérateur "in" pour chercher)
+
 texte = input("Entrez la chaîne principale : ")
 motif = input("Entrez le motif : ")
 
